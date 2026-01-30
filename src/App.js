@@ -7,7 +7,7 @@ import Dashboard from './components/Dashboard';
 import Login from './components/Login';
 
 const httpLink = createHttpLink({
-  uri: 'http://localhost:4000/graphql',
+  uri: 'http://13.232.104.79:4000/graphql',
 });
 
 const authLink = setContext((_, { headers }) => {
